@@ -6,7 +6,7 @@
   - Sword: baseDamage, level
   - Shield: baseDefense, level
 - ไม่เก็บค่าที่คำนวณได้ (max HP, max mana, run speed, damage) เพื่อไม่ให้ข้อมูลขัดแย้งกันหลัง level up
-- equipSword / equipShield เก็บ สำเนา และ getter คืนสำเนา เพื่อป้องกัน asliasing
+- equipSword / equipShield เก็บ สำเนา และ getter คืนสำเนา เพื่อป้องกัน aliasing
 
 ## 2. Operation ที่จำเป็น
 - Character: levelUp, maxHp, maxMana, hp, mana, isAlive, equip/unequip/levelUp ของดาบและโล่, attackDamage, takeAttack, runSpeed
